@@ -1,0 +1,116 @@
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Student Feedback Form</title>
+
+	<link rel="stylesheet" href="themes/B.min.css" />
+	<link rel="stylesheet" href="themes/jquery.mobile.icons.min.css" />
+
+	<link rel="stylesheet"
+	href="http://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css" />
+
+	<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+	<script src="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+<body>
+
+<div data-role="page" id="page1">
+
+	<!-- Header -->
+	<div data-role="header" data-theme="b">
+		<h1>Student Feedback Form</h1>
+	</div>
+
+	<!-- Main Content -->
+	<div data-role="content">
+
+		<form>
+
+			<!-- Name -->
+			<label for="name">Student Name:</label>
+			<input type="text" id="name"
+			placeholder="Enter your name">
+
+			<!-- Email -->
+			<label for="email">Email ID:</label>
+			<input type="email" id="email"
+			placeholder="Enter your email">
+
+			<!-- Department -->
+			<label for="dept">Department:</label>
+
+			<select id="dept">
+
+				<option>Computer</option>
+
+				<option>IT</option>
+
+				<option>Mechanical</option>
+
+				<option>Electrical</option>
+
+				<option>ETC</option>
+
+			</select>
+
+			<!-- Subject -->
+			<label for="subject">Favorite Subject:</label>
+			<input type="text" id="subject">
+
+			<!-- Feedback -->
+			<label for="feedback">Feedback:</label>
+
+			<textarea id="feedback"
+			placeholder="Write your feedback here">
+			</textarea>
+
+			<!-- Rating -->
+			<label for="range">Rating:</label>
+
+			<input type="range"
+			id="range"
+			min="0"
+			max="10"
+			value="5">
+
+			<!-- Flipped Toggle Switch -->
+			<label for="switch">
+				Are you satisfied with teaching?
+			</label>
+
+			<select id="switch"
+			data-role="flipswitch">
+
+				<option value="off">No</option>
+
+				<option value="on">Yes</option>
+
+			</select>
+
+			<!-- Checkbox -->
+			<label>
+				<input type="checkbox">
+				I agree all details are correct
+			</label>
+
+			<!-- Submit Button -->
+			<input type="submit"
+			value="Submit Feedback">
+
+		</form>
+
+	</div>
+
+	<!-- Footer -->
+	<div data-role="footer" data-theme="b">
+		<h4>WAD Practical Exam</h4>
+	</div>
+
+</div>
+
+</body>
+</html>
